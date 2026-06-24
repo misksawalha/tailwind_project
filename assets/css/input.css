@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+    --color-background :#252B42;
+    --color-foreground :#fff;
+    --color-card-foreground : #000;
+    --color-muted-foreground:#737373;
+    --color-primary :#23A6F0;
+
+
+    --font-montserrat:"Montserrat", sans-serif;
+}
+@layer base {
+    body{
+        @apply bg-background text-foreground font-montserrat
+    }
+
+    button {
+        cursor: pointer;
+    }
+    
+}
+
+@utility row{
+    @apply flex flex-row items-center gap-2
+}
+
+@utility stack{
+    @apply flex flex-col items-center gap-2
+}
+
+@utility center{
+    @apply  flex items-center justify-center
+}
